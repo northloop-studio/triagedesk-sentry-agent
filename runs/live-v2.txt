@@ -1,0 +1,81 @@
+[shim] dropped unsupported init option send_default_pii=False; debug=True; proxies from env
+ [sentry] DEBUG: Setting up integrations (with default = True)
+ [sentry] DEBUG: Did not import default integration sentry_sdk.integrations.aiohttp.AioHttpIntegration: AIOHTTP not installed or incompatible
+ [sentry] DEBUG: Did not import default integration sentry_sdk.integrations.anthropic.AnthropicIntegration: Anthropic not installed or incompatible
+ [sentry] DEBUG: Did not import default integration sentry_sdk.integrations.ariadne.AriadneIntegration: ariadne is not installed or incompatible
+ [sentry] DEBUG: Did not import default integration sentry_sdk.integrations.arq.ArqIntegration: Arq is not installed or incompatible
+ [sentry] DEBUG: Did not import default integration sentry_sdk.integrations.asyncpg.AsyncPGIntegration: asyncpg not installed or incompatible
+ [sentry] DEBUG: Did not import default integration sentry_sdk.integrations.boto3.Boto3Integration: botocore not installed
+ [sentry] DEBUG: Did not import default integration sentry_sdk.integrations.bottle.BottleIntegration: Bottle not installed or incompatible
+ [sentry] DEBUG: Did not import default integration sentry_sdk.integrations.celery.CeleryIntegration: Celery not installed
+ [sentry] DEBUG: Did not import default integration sentry_sdk.integrations.chalice.ChaliceIntegration: Chalice is not installed or incompatible
+ [sentry] DEBUG: Did not import default integration sentry_sdk.integrations.clickhouse_driver.ClickhouseDriverIntegration: clickhouse-driver not installed or incompatible
+ [sentry] DEBUG: Did not import default integration sentry_sdk.integrations.cohere.CohereIntegration: Cohere not installed or incompatible
+ [sentry] DEBUG: Did not import default integration sentry_sdk.integrations.django.DjangoIntegration: Django not installed
+ [sentry] DEBUG: Did not import default integration sentry_sdk.integrations.falcon.FalconIntegration: Falcon not installed or incompatible
+ [sentry] DEBUG: Did not import default integration sentry_sdk.integrations.fastapi.FastApiIntegration: Starlette is not installed or incompatible
+ [sentry] DEBUG: Did not import default integration sentry_sdk.integrations.flask.FlaskIntegration: Flask is not installed or incompatible
+ [sentry] DEBUG: Did not import default integration sentry_sdk.integrations.gql.GQLIntegration: gql is not installed or incompatible
+ [sentry] DEBUG: Did not import default integration sentry_sdk.integrations.google_genai.GoogleGenAIIntegration: google-genai not installed
+ [sentry] DEBUG: Did not import default integration sentry_sdk.integrations.graphene.GrapheneIntegration: graphene is not installed or incompatible
+ [sentry] DEBUG: Did not import default integration sentry_sdk.integrations.httpx.HttpxIntegration: httpx is not installed or incompatible
+ [sentry] DEBUG: Did not import default integration sentry_sdk.integrations.httpx2.Httpx2Integration: httpx2 is not installed or incompatible
+ [sentry] DEBUG: Did not import default integration sentry_sdk.integrations.huey.HueyIntegration: Huey is not installed or incompatible
+ [sentry] DEBUG: Did not import default integration sentry_sdk.integrations.huggingface_hub.HuggingfaceHubIntegration: Huggingface not installed or incompatible
+ [sentry] DEBUG: Did not import default integration sentry_sdk.integrations.langchain.LangchainIntegration: langchain not installed or incompatible
+ [sentry] DEBUG: Did not import default integration sentry_sdk.integrations.langgraph.LanggraphIntegration: langchain not installed or incompatible
+ [sentry] DEBUG: Did not import default integration sentry_sdk.integrations.litestar.LitestarIntegration: Litestar is not installed or incompatible
+ [sentry] DEBUG: Did not import default integration sentry_sdk.integrations.mcp.MCPIntegration: MCP SDK not installed or incompatible
+ [sentry] DEBUG: Did not import default integration sentry_sdk.integrations.openai.OpenAIIntegration: OpenAI not installed or incompatible
+ [sentry] DEBUG: Did not import default integration sentry_sdk.integrations.openai_agents.OpenAIAgentsIntegration: OpenAI Agents not installed
+ [sentry] DEBUG: Did not import default integration sentry_sdk.integrations.pydantic_ai.PydanticAIIntegration: pydantic-ai not installed
+ [sentry] DEBUG: Did not import default integration sentry_sdk.integrations.pymongo.PyMongoIntegration: Pymongo not installed or incompatible
+ [sentry] DEBUG: Did not import default integration sentry_sdk.integrations.pyramid.PyramidIntegration: Pyramid not installed or incompatible
+ [sentry] DEBUG: Did not import default integration sentry_sdk.integrations.quart.QuartIntegration: Quart is not installed or incompatible
+ [sentry] DEBUG: Did not import default integration sentry_sdk.integrations.rq.RqIntegration: RQ not installed or incompatible
+ [sentry] DEBUG: Did not import default integration sentry_sdk.integrations.sanic.SanicIntegration: Sanic not installed or incompatible
+ [sentry] DEBUG: Did not import default integration sentry_sdk.integrations.sqlalchemy.SqlalchemyIntegration: SQLAlchemy not installed or incompatible
+ [sentry] DEBUG: Did not import default integration sentry_sdk.integrations.starlette.StarletteIntegration: Starlette is not installed or incompatible
+ [sentry] DEBUG: Did not import default integration sentry_sdk.integrations.starlite.StarliteIntegration: Starlite is not installed or incompatible
+ [sentry] DEBUG: Did not import default integration sentry_sdk.integrations.tornado.TornadoIntegration: Tornado not installed or incompatible
+ [sentry] DEBUG: Setting up previously not enabled integration argv
+ [sentry] DEBUG: Setting up previously not enabled integration atexit
+ [sentry] DEBUG: Setting up previously not enabled integration dedupe
+ [sentry] DEBUG: Setting up previously not enabled integration excepthook
+ [sentry] DEBUG: Setting up previously not enabled integration modules
+ [sentry] DEBUG: Setting up previously not enabled integration stdlib
+ [sentry] DEBUG: Setting up previously not enabled integration threading
+ [sentry] DEBUG: Setting up previously not enabled integration unraisablehook
+ [sentry] DEBUG: Setting up previously not enabled integration redis
+ [sentry] DEBUG: Did not enable default integration redis: Redis client not installed
+ [sentry] DEBUG: Enabling integration argv
+ [sentry] DEBUG: Enabling integration atexit
+ [sentry] DEBUG: Enabling integration dedupe
+ [sentry] DEBUG: Enabling integration excepthook
+ [sentry] DEBUG: Enabling integration modules
+ [sentry] DEBUG: Enabling integration stdlib
+ [sentry] DEBUG: Enabling integration threading
+ [sentry] DEBUG: Enabling integration unraisablehook
+ [sentry] DEBUG: Setting SDK name to 'sentry.python'
+ [sentry] DEBUG: [Profiling] Setting up continuous profiler in thread mode
+ [sentry] DEBUG: [Tracing] Starting invoke_agent TriageDesk
+[shim] flush(timeout=5) -> flush(timeout=60)
+ [sentry] DEBUG: Flushing HTTP transport
+ [sentry] DEBUG: background worker got flush request
+ [sentry] DEBUG: Sending envelope [envelope with 1 items (span)] project:4512663224778752 host:o4512663222288384.ingest.us.sentry.io
+ [sentry] DEBUG: 2 event(s) pending on flush
+[delivery] HTTP 200 for envelope items=['span']
+ [sentry] DEBUG: background worker flushed
+
+=== TriageDesk v2 ===
+wall time: 1.93s | model calls: 12 | tool calls: 6 | cache hits: 6
+input tokens: 1272 | output tokens: 334 | total: 1606
+span log written to runs/run-v2.json
+[delivery] agent run (v2) done
+ [sentry] DEBUG: atexit: got shutdown signal
+ [sentry] DEBUG: atexit: shutting down client
+ [sentry] DEBUG: Flushing HTTP transport
+ [sentry] DEBUG: background worker got flush request
+ [sentry] DEBUG: background worker flushed
+ [sentry] DEBUG: Killing HTTP transport
+ [sentry] DEBUG: background worker got kill request
